@@ -35,10 +35,5 @@ java AlgorithmTask
 
 Given the following bracket sequence: [((())()(())]]
 
-**Can this sequence be considered correct?**  
-❌ No, the brackets are not balanced.
-
-**What needs to be changed to make it correct?**  
-✅ Replace the last `]` with `)` to fix the balance: [((())()(()))]
 
 
